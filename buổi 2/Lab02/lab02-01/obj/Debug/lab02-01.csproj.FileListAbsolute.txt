@@ -1,0 +1,10 @@
+C:\BT Thực Hành Window\buổi 2\Lab02\lab02-01\bin\Debug\lab02-01.exe.config
+C:\BT Thực Hành Window\buổi 2\Lab02\lab02-01\bin\Debug\lab02-01.exe
+C:\BT Thực Hành Window\buổi 2\Lab02\lab02-01\bin\Debug\lab02-01.pdb
+C:\BT Thực Hành Window\buổi 2\Lab02\lab02-01\obj\Debug\lab02-01.csproj.AssemblyReference.cache
+C:\BT Thực Hành Window\buổi 2\Lab02\lab02-01\obj\Debug\lab02_01.Form1.resources
+C:\BT Thực Hành Window\buổi 2\Lab02\lab02-01\obj\Debug\lab02_01.Properties.Resources.resources
+C:\BT Thực Hành Window\buổi 2\Lab02\lab02-01\obj\Debug\lab02-01.csproj.GenerateResource.cache
+C:\BT Thực Hành Window\buổi 2\Lab02\lab02-01\obj\Debug\lab02-01.csproj.CoreCompileInputs.cache
+C:\BT Thực Hành Window\buổi 2\Lab02\lab02-01\obj\Debug\lab02-01.exe
+C:\BT Thực Hành Window\buổi 2\Lab02\lab02-01\obj\Debug\lab02-01.pdb

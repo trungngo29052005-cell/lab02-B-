@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="lab02-01/lab02-01.csproj" />
+  <Project Path="lab02-02/lab02-02.csproj" />
+  <Project Path="lab02-03/lab02-03.csproj" />
+  <Project Path="lab02-04/lab02-04.csproj" />
+</Solution>
